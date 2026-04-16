@@ -9,8 +9,9 @@ third_party {
   }
   homepage: "http://javaparser.org/"
   identifier {
-    type: "Archive"
-    value: "https://github.com/javaparser/javaparser/archive/refs/tags/javaparser-parent-3.27.0.tar.gz"
-    version: "javaparser-parent-3.27.0"
+    type: "Git"
+    value: "https://github.com/javaparser/javaparser.git"
+    version: "76b9479428b7a402fcbbf33d9717c245b255e059"
+    closest_version: "javaparser-parent-3.27.0"
   }
 }
